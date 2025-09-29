@@ -1,0 +1,12 @@
+langchain
+langchain-google-genai
+google-generativeai
+faiss-cpu
+pypdf
+python-dotenv
+langchain-huggingface
+sentence-transformers
+pdf2image 
+pytesseract 
+pillow
+
